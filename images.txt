@@ -1,1 +1,1 @@
---platform=linux/arm64 surveyking/surveyking:v1.13.0
+--platform=linux/arm64 songloft/songloft:latest
